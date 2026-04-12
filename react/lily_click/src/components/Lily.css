@@ -1,0 +1,12 @@
+#lily{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+    height: 500px;
+}
